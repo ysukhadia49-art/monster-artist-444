@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140">
+  <rect x="4" y="4" width="312" height="132" fill="none" stroke="#B6FF00" stroke-width="4" />
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle"
+        font-family="'Space Mono', monospace"
+        font-size="72" font-weight="700" letter-spacing="12" fill="#FFFFFF">
+    444
+  </text>
+</svg>

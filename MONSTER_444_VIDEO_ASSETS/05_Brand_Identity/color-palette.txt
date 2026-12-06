@@ -1,0 +1,12 @@
+MONSTER ARTIST 444 — OFFICIAL COLOUR PALETTE
+==============================================
+
+Main Background:      #080808  (Deep Industrial Black)
+Secondary Background: #141414  (Surface Charcoal)
+Primary Accent:       #B6FF00  (Acid Lime)
+Electric Blue:        #087BFF  (Monster Electric Blue Glow)
+Neon Pink:            #FF1493  (Neon Pink Accent)
+Metallic Silver:      #BFC2C5  (Brushed Aluminium Silver)
+Primary Text:         #FFFFFF  (Pure White)
+Secondary Text:       #999999  (Muted Industrial Grey)
+Borders / Dividers:   rgba(255, 255, 255, 0.10) to rgba(255, 255, 255, 0.25)
